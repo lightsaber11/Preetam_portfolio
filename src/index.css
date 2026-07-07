@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "./styles/liquidGlass.css";
+@import "./styles/sections.css";
+
+@theme {
+  --color-coral: #ff4d6d;
+  --color-coral-deep: #c81d4f;
+  --color-cyan: #00e5ff;
+  --color-cyan-deep: #0091ea;
+  --color-purple: #7c3aed;
+  --color-purple-deep: #3b0f6b;
+  --color-acid: #b6ff3c;
+  --color-acid-deep: #5ea300;
+
+  --font-display: "Courier New", Courier, monospace;
+  --font-body: "Courier New", Courier, monospace;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: #ffffff;
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-purple) 60%, transparent);
+  color: white;
+}

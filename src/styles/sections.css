@@ -1,0 +1,12 @@
+.section-about {
+  background: #ff4d6d;
+}
+.section-experience {
+  background: #0091ea;
+}
+.section-resume {
+  background: #7c3aed;
+}
+.section-contact {
+  background: radial-gradient(120% 140% at 85% 100%, #ddff8a 0%, #b6ff3c 45%, #5ea300 100%);
+}
